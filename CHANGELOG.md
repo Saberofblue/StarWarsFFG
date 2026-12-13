@@ -1,4 +1,5 @@
 `2.0.8`
+* Tested on Foundry 14.371 (the November 2026 security release): no system change was needed.
 * Token vision: new characters and vehicles are created with vision enabled on their token, so their players can see a scene that uses Token Vision. Foundry's default is a token with no vision, which left such scenes black for players. Existing actors and placed tokens keep their setting (Token configuration, Vision tab, "Vision Enabled").
 * Character creator: an attitude toward the Force is offered on the Background tab under every ruleset (it was Force and Destiny only), whenever the backgrounds data has attitudes; it may be left blank. Culture, hook and attitude descriptions render their formatting instead of showing the tags.
 
